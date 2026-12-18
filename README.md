@@ -1,5 +1,3 @@
-# Take-home case study 
-
 ## The question
 
 The assignment didn't contain a question, so I did some exploratory analysis in the "MyNotebook" notebook to try to find a good question to answer. 
